@@ -411,3 +411,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [adityawirawan002/solana-rug-swap-mcp](https://github.com/adityawirawan002/solana-rug-swap-mcp) —— 零依赖 MIT 许可的 Solana SPL 代币安全审计（mint/freeze 权限、流动性、持仓集中度与 rug-check）及非托管 Jupiter Ultra V2 兑换 MCP 服务器与 CLI（支持 stdio 与 Streamable HTTP）。
 - [thup-ai/thup-mcp](https://github.com/thup-ai/thup-mcp) —— 交互式老照片修复 MCP 与 agent skill，支持 Claude Code、Cursor、Codex 与 DSH：免费的本机模式（离线查看、可点击问答、修复前后对比滑块）与可选 THUP.AI 2K/4K。
 - [guhang123-com/guhang-mcp](https://github.com/guhang123-com/guhang-mcp) —— 只读 A 股行情数据 MCP：提供工具与场景包，附 DSH 等客户端接入配置、Agent Skill 与 JS SDK。
+- [VideoTranslator.org](https://videotranslator.org/docs/mcp) —— 托管远程 Streamable HTTP MCP 服务器（`https://videotranslator.org/mcp`，OAuth 2.1 授权，14 个工具），支持最长 120 分钟 / 2 GB 视频的 AI 语音转写、31 语种字幕翻译与编辑、31 语种 AI 配音及硬烧录/软封装 MP4 渲染。新用户赠 100 积分与长视频前 2 分钟免费试看，按次积分包 $2 起；专有托管服务。
